@@ -1,0 +1,26 @@
+ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: lightblue;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+.delete-btn {
+    background: red;
+    color: white;
+    border:none;
+    border-radius: 5px;
+    cursor: pointer;
+}
